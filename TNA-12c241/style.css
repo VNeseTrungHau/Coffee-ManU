@@ -1,0 +1,162 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BANNER */
+.banner {
+    position: relative;
+    border-bottom: 2px solid black;
+    padding: 15px 20px;
+}
+
+.logo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 45px;
+}
+
+.banner-text {
+    text-align: center;
+}
+
+.banner-text h1 {
+    margin: 0;
+    color: #d23d3d;
+}
+
+.banner-text p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+/* NAV */
+.menu-bar {
+    background-color: #d23d3d;
+    
+}
+
+.menu-bar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.menu-bar li {
+    margin: 0 15px;
+}
+
+.menu-bar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    line-height: 40px;
+}
+
+.menu-bar a:hover {
+    text-decoration: underline;
+}
+
+/* ABOUT */
+.about {
+    background-color: #f5f5f5;
+    padding: 30px;
+    text-align: center;
+}
+.about-us {
+    display: flex;
+    flex-wrap: wrap;        /* 🔥 CHO PHÉP XUỐNG HÀNG */
+    gap: 20px;
+    padding: 20px;
+}
+
+.about-us img {
+    width: calc(33.333% - 14px); /* 3 ảnh / hàng */
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+
+
+/* FOOTER */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+.coffee-menu h2{
+    text-align: center ;
+    padding: 50px;
+    font-size: 50px;
+}
+
+
+/* MENU */
+.menu-list{
+    
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+.menu-box{
+     width: calc(50% - 10px);
+    border: 2px solid #d23d3d;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+.menu-list h3{
+    font-size: 35px;
+}
+
+
+/* CONTACT */
+.contact {
+    padding: 40px 60px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #d23d3d;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin: 6px 0;
+}
+
+.contact-form {
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #d23d3d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #b52f2f;
+}
